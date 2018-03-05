@@ -31,6 +31,7 @@
   - Desposito Lab
   - David Warren
   - Hans Johnson
+  - Michelle Voss
   - and many more…
 
 ## ADOPTING BIDS AT UIOWA
